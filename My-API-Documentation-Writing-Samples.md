@@ -32,3 +32,30 @@ You can use the balance request to find out what amount is available on the cred
 End-point for this operation
 
 `{{baseUrl}}/v1/balance`
+
+Responses will return standard codes.
+
+Response code: `200 OK`
+
+`{`
+    `"object": "balance",`
+    `"available": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "huf",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `],`
+    `"livemode": false,`
+    `"pending": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "huf",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `]`
+`}`
